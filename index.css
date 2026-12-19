@@ -1,0 +1,448 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #eef3ff,
+        #f8f9ff
+    );
+
+    color: #172033;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+
+    margin: 35px auto 60px;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 18px;
+
+    background: white;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 5px 20px rgba(30, 40, 80, 0.08);
+}
+
+
+/* LOGO */
+
+.logo-box img {
+    width: 170px;
+    height: auto;
+
+    display: block;
+}
+
+
+/* SUN / THEME BUTTON */
+
+.theme-button {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f0f2f8;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.theme-button:hover {
+    transform: scale(1.05);
+}
+
+.theme-button img {
+    width: 22px;
+    height: 22px;
+}
+
+
+/* =========================
+   TITLE SECTION
+========================= */
+
+.title-section {
+    margin-top: 35px;
+    margin-bottom: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.title-section h1 {
+    font-size: 32px;
+    font-weight: 700;
+
+    color: #182238;
+}
+
+
+/* =========================
+   FILTERS
+========================= */
+
+.filters {
+    display: flex;
+    gap: 9px;
+}
+
+.filter {
+    border: none;
+
+    background: white;
+
+    color: #30384d;
+
+    padding: 11px 19px;
+
+    border-radius: 25px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 2px 8px rgba(30, 40, 80, 0.08);
+
+    transition: 0.2s;
+}
+
+.filter:hover {
+    transform: translateY(-1px);
+}
+
+.active-filter {
+    background: #5d4bb5;
+
+    color: white;
+}
+
+
+/* =========================
+   EXTENSION GRID
+========================= */
+
+.extensions-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 17px;
+}
+
+
+/* =========================
+   EXTENSION CARD
+========================= */
+
+.extension-card {
+    min-height: 205px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: white;
+
+    border-radius: 17px;
+
+    border: 1px solid #e5e8ef;
+
+    box-shadow:
+        0 4px 12px rgba(30, 40, 80, 0.06);
+
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s;
+}
+
+.extension-card:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(30, 40, 80, 0.10);
+}
+
+
+/* =========================
+   CARD INFORMATION
+========================= */
+
+.extension-info {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 15px;
+}
+
+
+/* =========================
+   EXTENSION LOGO
+========================= */
+
+.extension-logo {
+    width: 52px;
+    height: 52px;
+
+    flex-shrink: 0;
+
+    object-fit: contain;
+}
+
+
+/* =========================
+   CARD TEXT
+========================= */
+
+.extension-info h2 {
+    margin-top: 2px;
+
+    margin-bottom: 7px;
+
+    font-size: 17px;
+
+    line-height: 1.2;
+
+    color: #182238;
+}
+
+.extension-info p {
+    color: #687083;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   CARD BOTTOM
+========================= */
+
+.card-bottom {
+    margin-top: auto;
+
+    padding-top: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+/* =========================
+   REMOVE BUTTON
+========================= */
+
+.remove-button {
+    background: white;
+
+    border: 1px solid #cdd2dc;
+
+    color: #263047;
+
+    padding: 8px 16px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.remove-button:hover {
+    background: #f1f2f6;
+
+    border-color: #9da4b2;
+}
+
+
+/* =========================
+   TOGGLE
+========================= */
+
+.toggle {
+    width: 39px;
+    height: 22px;
+
+    padding: 0;
+
+    border: none;
+
+    border-radius: 20px;
+
+    background: #c8ccd5;
+
+    position: relative;
+
+    cursor: pointer;
+
+    transition: background 0.2s;
+}
+
+
+/* TOGGLE CIRCLE */
+
+.toggle span {
+    position: absolute;
+
+    width: 16px;
+    height: 16px;
+
+    left: 3px;
+    top: 3px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    transition: 0.2s;
+
+    box-shadow:
+        0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ACTIVE TOGGLE */
+
+.toggle.on {
+    background: #c34d91;
+}
+
+.toggle.on span {
+    left: 20px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 850px) {
+
+    .extensions-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 94%;
+
+        margin-top: 20px;
+    }
+
+
+    .header {
+        height: 62px;
+
+        padding: 8px 13px;
+    }
+
+
+    .logo-box img {
+        width: 140px;
+    }
+
+
+    .title-section {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 18px;
+    }
+
+
+    .title-section h1 {
+        font-size: 27px;
+    }
+
+
+    .filters {
+        width: 100%;
+    }
+
+
+    .filter {
+        flex: 1;
+
+        padding: 10px 12px;
+    }
+
+
+    .extensions-grid {
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+    }
+
+
+    .extension-card {
+        min-height: 190px;
+    }
+
+}
